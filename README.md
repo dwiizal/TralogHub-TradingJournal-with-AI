@@ -1,0 +1,1 @@
+# TralogHub-TradingJournal-with-AI
